@@ -22,8 +22,9 @@ jobs:
           java-version: '25'
           cache: maven
 
-      - name: Build plugin
-        run: mvn clean package
+     
+        - name: Build plugin
+  run: mvn -f PvPQueue/pom.xml clean package
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
