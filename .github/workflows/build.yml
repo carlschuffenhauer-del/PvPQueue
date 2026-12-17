@@ -23,14 +23,14 @@ jobs:
           cache: maven
 
       - name: Show project files
-        run: ls -la
+        run: ls -la PvPQueue-GitHub-Build
 
       - name: Build plugin
-        run: mvn clean package
+        run: mvn -f PvPQueue-GitHub-Build/pom.xml clean package
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: PvPQueue
-          path: target/PvPQueue.jar
+          path: PvPQueue-GitHub-Build/target/PvPQueue.jar
           if-no-files-found: error
