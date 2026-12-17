@@ -1,0 +1,14 @@
+name: PvPQueue
+version: 1.0.0
+main: de.server.pvpqueue.PvPQueue
+api-version: '1.21'
+author: Server
+description: Simple 1v1 queue with inventory backup and restoration
+commands:
+  pvp:
+    description: PvPQueue commands
+    usage: /pvp
+permissions:
+  pvpqueue.admin:
+    description: Allows PvPQueue setup commands
+    default: op
